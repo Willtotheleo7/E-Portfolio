@@ -5,22 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>William Curtis Leonard II, MBA | Legal Operations & Risk Governance</title>
 <meta name="description" content="Legal Operations and Risk Governance professional. Harvey AI and Clio AI certified.">
-<meta name="referrer" content="no-referrer">
-<script>
-// If a photo fails, try the current HubSpot domain, then a copy in the images folder.
-const localNames = {'9.png':'logo-header.png','10.png':'logo-footer.png','will%206-1.jpg':'headshot.jpg','0%20(1).png':'hudson-award.png','g.jpg':'leadership-award.jpg','Certificate%20of%20Congressional%20Recognition.webp':'congressional.webp','Certificate%20of%20Special%20Congressional%20Recognition-1.jpg':'special-congressional.jpg','California%20State%20Legislature%20-%20Certificate%20of%20Recognition-1.jpg':'state-legislature.jpg','Screenshot%202026-03-31%20at%207.01.42%20AM.png':'pge.png','139.jpg':'jennifer-yates.jpg'};
-document.addEventListener('error', e => {
-  const img = e.target;
-  if (img.tagName !== 'IMG') return;
-  const src = img.getAttribute('src');
-  if (!img.dataset.file) img.dataset.file = src.split('?')[0].split('/').pop();
-  const step = +(img.dataset.step || 0);
-  const name = localNames[img.dataset.file];
-  if (!name || step > 1) return;
-  img.dataset.step = step + 1;
-  img.src = step === 0 ? src.replace('william-curtis-leonard-ii-46352761.hubspotpagebuilder.com', 'wcl2-46352761.hs-sites-na2.com') : 'images/' + name;
-}, true);
-</script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { theme: { extend: {
@@ -54,7 +38,7 @@ tailwind.config = { theme: { extend: {
 <header class="sticky top-0 z-40 bg-navy-900 shadow-lg">
   <div class="wrap flex items-center justify-between py-3">
     <a href="#home" class="bg-white rounded-md px-2 py-1 font-serif font-bold text-navy-900">
-      <img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/9.png?width=500&height=175&name=9.png" alt="William Curtis Leonard II" class="h-10 w-auto">
+      <img src="images/logo.png" alt="William Curtis Leonard II" class="h-10 w-auto">
     </a>
     <button id="menuBtn" class="lg:hidden text-white text-2xl p-2" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
     <nav id="menu" class="hidden lg:flex absolute lg:static top-full left-0 right-0 bg-navy-900 flex-col lg:flex-row p-4 lg:p-0 gap-1">
@@ -81,7 +65,7 @@ tailwind.config = { theme: { extend: {
           <a href="https://www.linkedin.com/in/william-leonard7/" target="_blank" rel="noopener" class="border border-white/40 px-5 py-3 rounded-lg hover:bg-white/10"><i class="fa-brands fa-linkedin mr-2"></i>LinkedIn</a>
         </div>
       </div>
-      <img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/will%206-1.jpg?width=400&height=508&name=will%206-1.jpg" alt="Portrait of William Curtis Leonard II" class="w-64 md:w-80 rounded-2xl border-4 border-gold-500 shadow-2xl mx-auto">
+      <img src="images/headshot.jpg" alt="Portrait of William Curtis Leonard II" class="w-64 md:w-80 rounded-2xl border-4 border-gold-500 shadow-2xl mx-auto">
     </div>
   </div>
 
@@ -90,6 +74,13 @@ tailwind.config = { theme: { extend: {
     <div class="card text-center"><p class="font-serif text-4xl font-bold text-emerald-700">100%</p><p class="font-semibold text-navy-900">Bar Compliance</p><p class="text-sm">Conflict-checking and master data governance</p></div>
     <div class="card text-center"><p class="font-serif text-4xl font-bold text-emerald-700">1,609%</p><p class="font-semibold text-navy-900">Weekly Clicks Growth</p><p class="text-sm">Joe &amp; Emmy Liu Foundation</p></div>
     <div class="card text-center"><p class="font-serif text-4xl font-bold text-emerald-700">100%</p><p class="font-semibold text-navy-900">Fall Retention Rate</p><p class="text-sm">Sankofa Summer Success Academy</p></div>
+  </div>
+
+  <div class="wrap pt-16 max-w-4xl text-center">
+    <p class="kicker">Featured</p><h2 class="h2 mb-2">President Yao on my journey</h2>
+    <p class="mb-6">CSUCI President Richard Yao, Ph.D., speaking about me at graduation.</p>
+    <iframe id="yao" class="w-full aspect-video rounded-xl shadow-xl" src="https://www.youtube.com/embed/e0xNOkI9BSk?start=2119" title="President Richard Yao at CSUCI graduation" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+    <p class="mt-3 text-sm"><a class="text-emerald-700 font-semibold" href="https://www.youtube.com/watch?v=e0xNOkI9BSk&amp;t=2119s" target="_blank" rel="noopener">Watch on YouTube from 35:19</a></p>
   </div>
 
   <div class="wrap py-16">
@@ -109,14 +100,7 @@ tailwind.config = { theme: { extend: {
     </div>
   </div>
 
-  <div class="wrap py-16">
-    <div class="card max-w-3xl mx-auto text-center">
-      <p class="kicker">Institutional support</p>
-      <h2 class="h2 mb-3">Richard Yao, Ph.D.</h2>
-      <p>Mentor, My Success Team</p>
-    </div>
-  </div>
-</section>
+  </section>
 
 <!-- STRATEGY -->
 <section id="strategy" class="page">
@@ -127,9 +111,11 @@ tailwind.config = { theme: { extend: {
       <article class="card"><span class="badge">Global Finalist · Pepperdine Winner · B-Academics National Honorable Mention</span><h3>AndCo Hospitality</h3><p>B-Corp National Case Competition.</p></article>
       <article class="card"><span class="badge">State Finalist</span><h3>Cedars-Sinai Medical Center</h3><p>Patient Upgrade and AIDET case.</p></article>
       <article class="card"><span class="badge">Pepperdine University Winner · State Finalist</span><h3>PG&amp;E Electrification Challenge</h3>
-        <button class="zoom mt-4 block w-full" data-title="PG&amp;E Electrification Challenge"><img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/Screenshot%202026-03-31%20at%207.01.42%20AM.png?width=1042&height=734&name=Screenshot%202026-03-31%20at%207.01.42%20AM.png" alt="PG&amp;E case competition graphic" loading="lazy" class="rounded-lg w-full"></button></article>
+        <button class="zoom mt-4 block w-full" data-title="PG&amp;E Electrification Challenge"><img src="images/pge-team.jpg" alt="PG&amp;E Home Electrification Challenge group" loading="lazy" class="rounded-lg w-full"></button></article>
       <article class="card"><span class="badge">CFALA Winner</span><h3>CFA Ethics Challenge</h3><p>Applied professional ethics.</p></article>
     </div>
+
+    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="CFA Ethics Challenge, CFA Society Los Angeles"><img src="images/cfa-team.jpg" alt="CFA Ethics Challenge, CFA Society Los Angeles" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">CFA Ethics Challenge, CFA Society Los Angeles</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="Competition team"><img src="images/team-lakeside.jpg" alt="Competition team" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">Competition team</figcaption></figure></div>
 
     <h2 class="h2 mt-16 mb-3">Management consulting leadership</h2>
     <p class="mb-8">CI Solutions (Consultant &amp; Project Manager, 2022–2023) and E2B.</p>
@@ -151,12 +137,14 @@ tailwind.config = { theme: { extend: {
       <span class="badge">August 2022 – Present</span>
       <h3>NAACP Ventura County Youth &amp; College Division · Former President &amp; Member</h3>
       <ul class="list">
-        <li>Dr. H. Claude Hudson Award; Congressional, Special Congressional and CA State Legislature recognition.</li>
+        <li>Branch earned the 2023 Dr. H. Claude Hudson Award (Best Branch). Received Congressional, Special Congressional and CA State Legislature recognition.</li>
         <li>Added 6+ executive mentors, boosting membership 25%.</li>
         <li>Voting Delegate, 36th and 37th CA/HI State Conventions.</li>
         <li>Juneteenth keynote to 250+ leaders; featured in Ojai Valley News.</li>
       </ul>
     </article>
+
+    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="NAACP California Hawaii State Conference"><img src="images/naacp-podium.jpg" alt="NAACP California Hawaii State Conference" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">NAACP California Hawaii State Conference</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="At the state conference"><img src="images/naacp-conference.jpg" alt="At the state conference" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">At the state conference</figcaption></figure></div>
 
     <h2 class="h2 mt-14 mb-8">Institutional governance &amp; programs</h2>
     <div class="grid md:grid-cols-2 gap-6">
@@ -165,6 +153,8 @@ tailwind.config = { theme: { extend: {
       <article class="card"><h3>CSUCI Black Student Union</h3><p>Chairman; Class of 2023 Black Student Leadership Award.</p></article>
       <article class="card"><h3>CSUCI Business Club</h3><p>President, 50+ members.</p></article>
     </div>
+
+    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="Black Excellence Project"><img src="images/black-excellence-project.jpg" alt="Black Excellence Project" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">Black Excellence Project</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="Speaking engagement"><img src="images/speaking.jpg" alt="Speaking engagement" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">Speaking engagement</figcaption></figure></div>
 
     <h2 class="h2 mt-14 mb-8">Keynote speaking</h2>
     <div class="grid md:grid-cols-2 gap-6">
@@ -223,6 +213,8 @@ tailwind.config = { theme: { extend: {
       <article class="card"><span class="badge">August 2023</span><h3>CSU Channel Islands</h3><p>B.S. in Business Administration, Marketing</p></article>
     </div>
 
+    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="Pepperdine graduation"><img src="images/pepperdine-graduation.jpg" alt="Pepperdine graduation" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">Pepperdine graduation</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="CSUCI graduation"><img src="images/csuci-graduation.jpg" alt="CSUCI graduation" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">CSUCI graduation</figcaption></figure></div>
+
     <h2 class="h2 mt-14 mb-8">Core competencies</h2>
     <div class="grid md:grid-cols-2 gap-6">
       <article class="card"><h3>Legal Operations &amp; Governance</h3><p>Legal intake, conflicts analysis, ethical safeguards, compliance, matter lifecycle data</p></article>
@@ -233,7 +225,7 @@ tailwind.config = { theme: { extend: {
 
     <h2 class="h2 mt-14 mb-8">My Success Team</h2>
     <div class="grid md:grid-cols-3 gap-6">
-      <article class="card text-center"><img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/139.jpg?width=200&height=152&name=139.jpg" alt="Jennifer Yates, Esq." loading="lazy" class="w-32 h-32 object-cover rounded-full mx-auto mb-4 border-4 border-gold-300"><h3>Jennifer Yates, Esq.</h3><p>Mentor</p></article>
+      <article class="card text-center"><img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/139.jpg?width=200&height=152&name=139.jpg" alt="Jennifer Yates, Esq." loading="lazy" onerror="this.outerHTML='<div class=&quot;w-32 h-32 rounded-full mx-auto mb-4 bg-navy-800 text-gold-300 flex items-center justify-center text-3xl font-serif&quot;>JY</div>'" class="w-32 h-32 object-cover rounded-full mx-auto mb-4 border-4 border-gold-300"><h3>Jennifer Yates, Esq.</h3><p>Mentor</p></article>
       <article class="card text-center"><div class="w-32 h-32 rounded-full mx-auto mb-4 bg-navy-800 text-gold-300 flex items-center justify-center text-3xl font-serif" aria-hidden="true">RY</div><h3>Richard Yao, Ph.D.</h3><p>Mentor</p></article>
       <article class="card text-center"><div class="w-32 h-32 rounded-full mx-auto mb-4 bg-navy-800 text-gold-300 flex items-center justify-center text-3xl font-serif" aria-hidden="true">MB</div><h3>Dr. Maria Ballesteros-Sola</h3><p>Mentor</p></article>
     </div>
@@ -257,7 +249,7 @@ tailwind.config = { theme: { extend: {
 
 <footer class="bg-navy-900 text-slate-300 py-10">
   <div class="wrap flex flex-col md:flex-row items-center justify-between gap-6">
-    <div class="bg-white rounded-md px-3 py-1 text-navy-900"><img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/10.png?width=500&height=175&name=10.png" alt="William Curtis Leonard II logo" class="h-14 w-auto"></div>
+    <div class="bg-white rounded-md px-3 py-1 text-navy-900"><img src="images/logo.png" alt="William Curtis Leonard II logo" class="h-14 w-auto"></div>
     <ul class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 text-sm">
       <li><a class="hover:text-gold-300" href="https://www.linkedin.com/in/william-leonard7/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin mr-2"></i>linkedin.com/in/william-leonard7</a></li>
       <li><a class="hover:text-gold-300" href="mailto:William2theleonard7@gmail.com"><i class="fa-solid fa-envelope mr-2"></i>William2theleonard7@gmail.com</a></li>
@@ -281,19 +273,18 @@ tailwind.config = { theme: { extend: {
 </dialog>
 
 <script>
-const base = 'https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/';
 const awards = [
-  ['NAACP Dr. H. Claude Hudson Award', 'hubfs/0%20(1).png'],
-  ['CSUCI Black Student Leadership Award', 'hs-fs/hubfs/g.jpg?width=2000&name=g.jpg'],
-  ['Certificate of Congressional Recognition', 'hs-fs/hubfs/Certificate%20of%20Congressional%20Recognition.webp?width=1200&height=900&name=Certificate%20of%20Congressional%20Recognition.webp'],
-  ['Certificate of Special Congressional Recognition', 'hs-fs/hubfs/Certificate%20of%20Special%20Congressional%20Recognition-1.jpg?width=2000&height=1500&name=Certificate%20of%20Special%20Congressional%20Recognition-1.jpg'],
-  ['California State Legislature Recognition', 'hs-fs/hubfs/California%20State%20Legislature%20-%20Certificate%20of%20Recognition-1.jpg?width=2000&height=1500&name=California%20State%20Legislature%20-%20Certificate%20of%20Recognition-1.jpg'],
-  ['PG&E Case Competition', 'hs-fs/hubfs/Screenshot%202026-03-31%20at%207.01.42%20AM.png?width=1042&height=734&name=Screenshot%202026-03-31%20at%207.01.42%20AM.png']
-];
+  ['2023 Dr. H. Claude Hudson Award (Ventura County Branch)', 'hudson-award.jpg'],
+  ['CSUCI graduation', 'csuci-graduation.jpg'],
+  ['Congressional Recognition, Rep. Julia Brownley', 'congressional.jpg'],
+  ['Special Congressional Recognition, Rep. Salud O. Carbajal', 'special-congressional.jpg'],
+  ['CA State Legislature Certificate of Recognition', 'state-legislature.jpg'],
+  ['PG&E Home Electrification Challenge', 'pge-team.jpg']
+].map(([t, f]) => [t, 'images/' + f]);
 
 document.getElementById('gallery').innerHTML = awards.map(([title, path], i) =>
   `<button class="card !p-3 text-left" data-i="${i}">
-     <img src="${base + path}" alt="${title}" loading="lazy" class="w-full h-52 object-contain bg-slate-100 rounded-lg">
+     <img src="${path}" alt="${title}" loading="lazy" class="w-full h-52 object-contain bg-slate-100 rounded-lg">
      <span class="block mt-3 font-semibold text-navy-900 text-sm">${title}</span>
    </button>`).join('');
 
@@ -303,7 +294,7 @@ const lbTitle = document.getElementById('lbTitle');
 const lbNav = document.getElementById('lbNav');
 let current = 0;
 function show(title, src) { lbTitle.textContent = title; lbImg.src = src; lbImg.alt = title; if (!box.open) box.showModal(); }
-function showAward(i) { current = (i + awards.length) % awards.length; lbNav.classList.remove('hidden'); show(awards[current][0], document.querySelector(`[data-i="${current}"] img`).src); }
+function showAward(i) { current = (i + awards.length) % awards.length; lbNav.classList.remove('hidden'); show(awards[current][0], awards[current][1]); }
 document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => showAward(+b.dataset.i));
 document.querySelectorAll('.zoom').forEach(b => b.onclick = () => { lbNav.classList.add('hidden'); show(b.dataset.title, b.querySelector('img').src); });
 document.getElementById('lbClose').onclick = () => box.close();
@@ -331,6 +322,7 @@ function route(id) {
   if (!ids.includes(id)) id = 'home';
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === id));
   document.querySelectorAll('.nav-btn').forEach(a => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (id !== 'home') { const v = document.getElementById('yao'); v.src = v.src; }
   setMenu(false);
   window.scrollTo(0, 0);
 }
