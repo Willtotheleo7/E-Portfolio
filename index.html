@@ -94,9 +94,9 @@ tailwind.config = { theme: { extend: {
 
   <div class="bg-white border-y border-slate-200 py-16">
     <div class="wrap">
-      <p class="kicker">Recognition</p><h2 class="h2 mb-2">Accolades &amp; certificates</h2>
-      <p class="mb-8">Click to enlarge.</p>
-      <div id="gallery" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <p class="kicker">Proof in pictures</p><h2 class="h2 mb-2">Evidence of work</h2>
+      <p class="mb-8 max-w-3xl">Much of my work is confidential or proprietary. These photos and recognitions show what I can share. Click to enlarge.</p>
+      <div id="gallery"></div>
     </div>
   </div>
 
@@ -115,7 +115,7 @@ tailwind.config = { theme: { extend: {
       <article class="card"><span class="badge">CFALA Winner</span><h3>CFA Ethics Challenge</h3><p>Applied professional ethics.</p></article>
     </div>
 
-    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="CFA Ethics Challenge, CFA Society Los Angeles"><img src="images/cfa-team.jpg" alt="CFA Ethics Challenge, CFA Society Los Angeles" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">CFA Ethics Challenge, CFA Society Los Angeles</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="Competition team"><img src="images/team-lakeside.jpg" alt="Competition team" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">Competition team</figcaption></figure></div>
+    <div class="grid sm:grid-cols-2 gap-6 mt-6"><figure class=""><button class="zoom block w-full" data-title="CFA Ethics Challenge, CFA Society Los Angeles"><img src="images/cfa-team.jpg" alt="CFA Ethics Challenge, CFA Society Los Angeles" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">CFA Ethics Challenge, CFA Society Los Angeles</figcaption></figure><figure class=""><button class="zoom block w-full" data-title="B-Corp Case Competition team"><img src="images/team-lakeside.jpg" alt="B-Corp Case Competition team" loading="lazy" class="w-full h-72 object-cover object-top rounded-xl"></button><figcaption class="text-sm mt-2">B-Corp Case Competition team</figcaption></figure></div>
 
     <h2 class="h2 mt-16 mb-3">Management consulting leadership</h2>
     <p class="mb-8">CI Solutions (Consultant &amp; Project Manager, 2022–2023) and E2B.</p>
@@ -273,20 +273,32 @@ tailwind.config = { theme: { extend: {
 </dialog>
 
 <script>
-const awards = [
-  ['2023 Dr. H. Claude Hudson Award (Ventura County Branch)', 'hudson-award.jpg'],
-  ['CSUCI graduation', 'csuci-graduation.jpg'],
-  ['Congressional Recognition, Rep. Julia Brownley', 'congressional.jpg'],
-  ['Special Congressional Recognition, Rep. Salud O. Carbajal', 'special-congressional.jpg'],
-  ['CA State Legislature Certificate of Recognition', 'state-legislature.jpg'],
-  ['PG&E Home Electrification Challenge', 'pge-team.jpg']
-].map(([t, f]) => [t, 'images/' + f]);
-
-document.getElementById('gallery').innerHTML = awards.map(([title, path], i) =>
-  `<button class="card !p-3 text-left" data-i="${i}">
-     <img src="${path}" alt="${title}" loading="lazy" class="w-full h-52 object-contain bg-slate-100 rounded-lg">
-     <span class="block mt-3 font-semibold text-navy-900 text-sm">${title}</span>
-   </button>`).join('');
+const groups = [
+  ['Case competitions', [
+    ['B-Corp Case Competition team', 'team-lakeside.jpg'],
+    ['CFA Ethics Challenge, CFA Society Los Angeles', 'cfa-team.jpg'],
+    ['PG&E Home Electrification Challenge', 'pge-team.jpg']]],
+  ['Leadership & speaking', [
+    ['NAACP California Hawaii State Conference', 'naacp-podium.jpg'],
+    ['At the state conference', 'naacp-conference.jpg'],
+    ['Speaking engagement', 'speaking.jpg'],
+    ['Black Excellence Project', 'black-excellence-project.jpg']]],
+  ['Awards & recognition', [
+    ['2023 Dr. H. Claude Hudson Award (Ventura County Branch)', 'hudson-award.jpg'],
+    ['Congressional Recognition, Rep. Julia Brownley', 'congressional.jpg'],
+    ['Special Congressional Recognition, Rep. Salud O. Carbajal', 'special-congressional.jpg'],
+    ['CA State Legislature Certificate of Recognition', 'state-legislature.jpg']]],
+  ['Education', [
+    ['Pepperdine graduation', 'pepperdine-graduation.jpg'],
+    ['CSUCI graduation', 'csuci-graduation.jpg'],
+    ['Portrait', 'headshot.jpg']]]
+];
+const awards = [];
+document.getElementById('gallery').innerHTML = groups.map(([name, items]) =>
+  `<h3 class="font-serif text-xl font-semibold text-navy-900 mt-8 mb-4">${name}</h3><div class="grid grid-cols-2 lg:grid-cols-4 gap-4">` +
+  items.map(([t, f]) => { const i = awards.push([t, 'images/' + f]) - 1;
+    return `<button class="card !p-3 text-left" data-i="${i}"><img src="images/${f}" alt="${t}" loading="lazy" class="w-full h-52 object-contain bg-slate-100 rounded-lg"><span class="block mt-3 font-semibold text-navy-900 text-sm">${t}</span></button>`; }).join('') +
+  '</div>').join('');
 
 const box = document.getElementById('lightbox');
 const lbImg = document.getElementById('lbImg');
