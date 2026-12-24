@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>William Curtis Leonard II, MBA | Legal Operations & Risk Governance</title>
 <meta name="description" content="Legal Operations and Risk Governance professional. Harvey AI and Clio AI certified.">
+<meta name="referrer" content="no-referrer">
+<script>
+// If a photo fails, try the current HubSpot domain, then a copy in the images folder.
+const localNames = {'9.png':'logo-header.png','10.png':'logo-footer.png','will%206-1.jpg':'headshot.jpg','0%20(1).png':'hudson-award.png','g.jpg':'leadership-award.jpg','Certificate%20of%20Congressional%20Recognition.webp':'congressional.webp','Certificate%20of%20Special%20Congressional%20Recognition-1.jpg':'special-congressional.jpg','California%20State%20Legislature%20-%20Certificate%20of%20Recognition-1.jpg':'state-legislature.jpg','Screenshot%202026-03-31%20at%207.01.42%20AM.png':'pge.png','139.jpg':'jennifer-yates.jpg'};
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (img.tagName !== 'IMG') return;
+  const src = img.getAttribute('src');
+  if (!img.dataset.file) img.dataset.file = src.split('?')[0].split('/').pop();
+  const step = +(img.dataset.step || 0);
+  const name = localNames[img.dataset.file];
+  if (!name || step > 1) return;
+  img.dataset.step = step + 1;
+  img.src = step === 0 ? src.replace('william-curtis-leonard-ii-46352761.hubspotpagebuilder.com', 'wcl2-46352761.hs-sites-na2.com') : 'images/' + name;
+}, true);
+</script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { theme: { extend: {
@@ -59,7 +75,7 @@ tailwind.config = { theme: { extend: {
       <div>
         <p class="text-gold-300 font-semibold tracking-wide mb-3">Legal Operations &amp; Risk Governance Professional | Harvey AI &amp; Clio AI Certified</p>
         <h1 class="font-serif text-4xl md:text-5xl font-bold mb-5">William Curtis Leonard II, MBA</h1>
-        <p class="text-lg text-slate-200 max-w-2xl">I bring 3+ years of dedicated legal intake leadership and 5+ years in operational strategy and data governance. I work with executives and senior attorneys to optimize client onboarding, enforce risk-mitigation frameworks and architect automated legal intake workflows.</p>
+        <p class="text-lg text-slate-200 max-w-2xl">3+ years leading legal intake and 5+ in operations strategy and data governance. I help executives and attorneys improve onboarding, manage risk and automate workflows.</p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="mailto:William2theleonard7@gmail.com" class="bg-gold-500 text-navy-900 font-semibold px-5 py-3 rounded-lg hover:bg-gold-300"><i class="fa-solid fa-envelope mr-2"></i>Get in touch</a>
           <a href="https://www.linkedin.com/in/william-leonard7/" target="_blank" rel="noopener" class="border border-white/40 px-5 py-3 rounded-lg hover:bg-white/10"><i class="fa-brands fa-linkedin mr-2"></i>LinkedIn</a>
@@ -79,16 +95,16 @@ tailwind.config = { theme: { extend: {
   <div class="wrap py-16">
     <p class="kicker">Where I add value</p><h2 class="h2 mb-8">Three strategic pillars</h2>
     <div class="grid md:grid-cols-3 gap-6">
-      <a href="#strategy" class="card block"><i class="fa-solid fa-chess-knight text-2xl text-gold-700 mb-3"></i><h3>Strategy &amp; Consulting</h3><p>National case competitions and consulting engagements spanning culture, efficiency, marketing and sustainability.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
-      <a href="#leadership" class="card block"><i class="fa-solid fa-people-group text-2xl text-gold-700 mb-3"></i><h3>Leadership &amp; Change</h3><p>Organizational leadership, student funding, mentorship and keynote speaking.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
-      <a href="#digital" class="card block"><i class="fa-solid fa-scale-balanced text-2xl text-gold-700 mb-3"></i><h3>Digital Strategy &amp; Legal Tech</h3><p>Legal intake automation, AI governance, data-driven marketing and policy research.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
+      <a href="#strategy" class="card block"><i class="fa-solid fa-chess-knight text-2xl text-gold-700 mb-3"></i><h3>Strategy &amp; Consulting</h3><p>Case competitions and consulting across culture, operations, marketing and ESG.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
+      <a href="#leadership" class="card block"><i class="fa-solid fa-people-group text-2xl text-gold-700 mb-3"></i><h3>Leadership &amp; Change</h3><p>Community leadership, student programs and keynotes.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
+      <a href="#digital" class="card block"><i class="fa-solid fa-scale-balanced text-2xl text-gold-700 mb-3"></i><h3>Digital Strategy &amp; Legal Tech</h3><p>Intake automation, AI governance, marketing and research.</p><p class="mt-4 font-semibold text-emerald-700">Explore <i class="fa-solid fa-arrow-right"></i></p></a>
     </div>
   </div>
 
   <div class="bg-white border-y border-slate-200 py-16">
     <div class="wrap">
       <p class="kicker">Recognition</p><h2 class="h2 mb-2">Accolades &amp; certificates</h2>
-      <p class="mb-8">Select any item to view it full size.</p>
+      <p class="mb-8">Click to enlarge.</p>
       <div id="gallery" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </div>
@@ -106,23 +122,23 @@ tailwind.config = { theme: { extend: {
 <section id="strategy" class="page">
   <div class="wrap py-14">
     <p class="kicker">Strategy &amp; Consulting</p><h1 class="h2 mb-3">Competitive case strategy</h1>
-    <p class="max-w-3xl mb-8">Case competitions that tested my ability to diagnose a problem, build a recommendation and defend it.</p>
+    <div class="mb-8"></div>
     <div class="grid md:grid-cols-2 gap-6">
       <article class="card"><span class="badge">Global Finalist · Pepperdine Winner · B-Academics National Honorable Mention</span><h3>AndCo Hospitality</h3><p>B-Corp National Case Competition.</p></article>
-      <article class="card"><span class="badge">State Finalist</span><h3>Cedars-Sinai Medical Center</h3><p>Case competition focused on the Patient Upgrade and AIDET.</p></article>
-      <article class="card"><span class="badge">Pepperdine University Winner · State Finalist</span><h3>PG&amp;E Electrification Challenge</h3><p>A strategy challenge centered on electrification.</p>
+      <article class="card"><span class="badge">State Finalist</span><h3>Cedars-Sinai Medical Center</h3><p>Patient Upgrade and AIDET case.</p></article>
+      <article class="card"><span class="badge">Pepperdine University Winner · State Finalist</span><h3>PG&amp;E Electrification Challenge</h3>
         <button class="zoom mt-4 block w-full" data-title="PG&amp;E Electrification Challenge"><img src="https://william-curtis-leonard-ii-46352761.hubspotpagebuilder.com/hs-fs/hubfs/Screenshot%202026-03-31%20at%207.01.42%20AM.png?width=1042&height=734&name=Screenshot%202026-03-31%20at%207.01.42%20AM.png" alt="PG&amp;E case competition graphic" loading="lazy" class="rounded-lg w-full"></button></article>
-      <article class="card"><span class="badge">CFALA Winner</span><h3>CFA Ethics Challenge</h3><p>A competition in applied professional ethics, a foundation for my risk governance work.</p></article>
+      <article class="card"><span class="badge">CFALA Winner</span><h3>CFA Ethics Challenge</h3><p>Applied professional ethics.</p></article>
     </div>
 
     <h2 class="h2 mt-16 mb-3">Management consulting leadership</h2>
-    <p class="mb-8">Consulting work through CI Solutions (Consultant &amp; Project Manager, June 2022 – August 2023) and E2B.</p>
+    <p class="mb-8">CI Solutions (Consultant &amp; Project Manager, 2022–2023) and E2B.</p>
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-      <article class="card"><h3>Venturi Supply</h3><p class="mb-3">Assessed organizational culture following a merger.</p><span class="tag">Post-merger</span><span class="tag">Culture</span></article>
-      <article class="card"><h3>AmPac Business Capital</h3><p class="mb-3">Assessed internal structure and operational efficiency.</p><span class="tag">Structure</span><span class="tag">Efficiency</span></article>
-      <article class="card"><h3>Reload Pickleball</h3><p class="mb-3">2026 national marketing campaign and brand positioning.</p><span class="tag">Marketing</span><span class="tag">Brand</span></article>
-      <article class="card"><h3>Ohana Pet Hospital</h3><p class="mb-3">Corporate sustainability audit. Three policies supported a 2.5% increase in B Impact Score.</p><span class="tag">ESG</span><span class="tag">+2.5% B Impact</span></article>
-      <article class="card"><h3>Community Advocacy Coalition</h3><p class="mb-3">Three-year strategic growth framework for an annual budget of $50K+.</p><span class="tag">Strategic planning</span><span class="tag">Nonprofit</span></article>
+      <article class="card"><h3>Venturi Supply</h3><p class="mb-3">Post-merger culture assessment.</p><span class="tag">Post-merger</span><span class="tag">Culture</span></article>
+      <article class="card"><h3>AmPac Business Capital</h3><p class="mb-3">Structure and efficiency assessment.</p><span class="tag">Structure</span><span class="tag">Efficiency</span></article>
+      <article class="card"><h3>Reload Pickleball</h3><p class="mb-3">2026 national campaign and brand positioning.</p><span class="tag">Marketing</span><span class="tag">Brand</span></article>
+      <article class="card"><h3>Ohana Pet Hospital</h3><p class="mb-3">Sustainability audit; 3 policies raised B Impact Score 2.5%.</p><span class="tag">ESG</span><span class="tag">+2.5% B Impact</span></article>
+      <article class="card"><h3>Community Advocacy Coalition</h3><p class="mb-3">3-year growth framework for a $50K+ annual budget.</p><span class="tag">Strategic planning</span><span class="tag">Nonprofit</span></article>
     </div>
   </div>
 </section>
@@ -135,25 +151,25 @@ tailwind.config = { theme: { extend: {
       <span class="badge">August 2022 – Present</span>
       <h3>NAACP Ventura County Youth &amp; College Division · Former President &amp; Member</h3>
       <ul class="list">
-        <li>Recipient of the Dr. H. Claude Hudson Award, plus Congressional, Special Congressional and California State Legislature recognition.</li>
-        <li>Implemented a program of 6+ executive mentors to boost membership by 25%.</li>
-        <li>Served as Voting Delegate at the 36th and 37th California/Hawaii State Conventions.</li>
-        <li>Delivered a Juneteenth keynote to 250+ leaders; featured in Ojai Valley News.</li>
+        <li>Dr. H. Claude Hudson Award; Congressional, Special Congressional and CA State Legislature recognition.</li>
+        <li>Added 6+ executive mentors, boosting membership 25%.</li>
+        <li>Voting Delegate, 36th and 37th CA/HI State Conventions.</li>
+        <li>Juneteenth keynote to 250+ leaders; featured in Ojai Valley News.</li>
       </ul>
     </article>
 
     <h2 class="h2 mt-14 mb-8">Institutional governance &amp; programs</h2>
     <div class="grid md:grid-cols-2 gap-6">
-      <article class="card"><h3>CSU Black Excellence Project</h3><p>Student Lead for a CSU-wide initiative that identified top Black student programs to secure $64K in student funding.</p></article>
-      <article class="card"><h3>Sankofa Summer Success Academy</h3><p>Student Program Coordinator (July 2019 – August 2023). Directed operational workflow and the academy for 80 students, achieving 100% fall semester retention.</p></article>
-      <article class="card"><h3>CSUCI Black Student Union</h3><p>Chairman. Recognized with the Class of 2023 Black Student Leadership Award.</p></article>
-      <article class="card"><h3>CSUCI Business Club</h3><p>President of an organization with 50+ members.</p></article>
+      <article class="card"><h3>CSU Black Excellence Project</h3><p>Student Lead. Identified top Black student programs to secure $64K in funding.</p></article>
+      <article class="card"><h3>Sankofa Summer Success Academy</h3><p>Program Coordinator, 2019–2023. 80 students, 100% fall retention.</p></article>
+      <article class="card"><h3>CSUCI Black Student Union</h3><p>Chairman; Class of 2023 Black Student Leadership Award.</p></article>
+      <article class="card"><h3>CSUCI Business Club</h3><p>President, 50+ members.</p></article>
     </div>
 
     <h2 class="h2 mt-14 mb-8">Keynote speaking</h2>
     <div class="grid md:grid-cols-2 gap-6">
-      <article class="card"><i class="fa-solid fa-microphone text-gold-700 text-xl mb-3"></i><h3>Sankofa Peer Mentoring Talk</h3><p>Spoke on peer mentoring within the Sankofa community.</p></article>
-      <article class="card"><i class="fa-solid fa-microphone text-gold-700 text-xl mb-3"></i><h3>CSUCI Business Club Alumni Panel</h3><p>Shared alumni perspective with 30+ student leaders.</p></article>
+      <article class="card"><i class="fa-solid fa-microphone text-gold-700 text-xl mb-3"></i><h3>Sankofa Peer Mentoring Talk</h3><p>Peer mentoring.</p></article>
+      <article class="card"><i class="fa-solid fa-microphone text-gold-700 text-xl mb-3"></i><h3>CSUCI Business Club Alumni Panel</h3><p>Alumni panel for 30+ student leaders.</p></article>
     </div>
   </div>
 </section>
@@ -166,31 +182,31 @@ tailwind.config = { theme: { extend: {
       <span class="badge">August 2023 – Present</span>
       <h3>Lead Intake Specialist &amp; Legal Assistant · Bamieh &amp; De Smeth</h3>
       <ul class="list mb-4">
-        <li>Direct end-to-end client intake and matter lifecycle operations across Civil, Family and Criminal practices, overseeing conflict checks and onboarding.</li>
-        <li>Designed intake workflows and standard operating procedures in Clio Grow that automate dynamic retainer agreements and forms, working with managing partners to remove bottlenecks and boost firmwide efficiency by 45%.</li>
-        <li>Enforced conflict-checking and master data governance protocols, using Clio intake reports to resolve party discrepancies while maintaining 100% bar compliance.</li>
-        <li>Draft correspondence, pleadings, motions and discovery across 3 practice areas, and manage e-filings, litigation deadlines, trial preparation, closing binders, time entries and case files.</li>
+        <li>Lead client intake, conflict checks and onboarding across Civil, Family and Criminal matters.</li>
+        <li>Automated retainers and forms in Clio Grow, raising firmwide efficiency 45%.</li>
+        <li>Enforce conflict and data governance protocols with 100% bar compliance.</li>
+        <li>Draft pleadings, motions and discovery; manage e-filings, deadlines and trial prep.</li>
       </ul>
       <span class="tag">Clio Manage</span><span class="tag">Clio Grow</span><span class="tag">Microsoft 365</span><span class="tag">SharePoint</span><span class="tag">Teams</span><span class="tag">Excel</span><span class="tag">Harvey AI</span><span class="tag">Human-in-the-Loop Safeguards</span>
     </article>
 
     <h2 class="h2 mt-14 mb-8">Certifications</h2>
     <div class="grid md:grid-cols-2 gap-6">
-      <article class="card"><i class="fa-solid fa-certificate text-gold-700 text-xl mb-3"></i><h3>Harvey AI Level 1</h3><p class="font-semibold">Foundations &amp; Legal Engineer</p><p>AI risk governance, human-in-the-loop compliance and workflow adoption.</p></article>
-      <article class="card"><i class="fa-solid fa-certificate text-gold-700 text-xl mb-3"></i><h3>Advanced Clio Legal AI</h3><p>Intake process automation, legal operations workflows and information governance system integrations.</p></article>
+      <article class="card"><i class="fa-solid fa-certificate text-gold-700 text-xl mb-3"></i><h3>Harvey AI Level 1</h3><p class="font-semibold">Foundations &amp; Legal Engineer</p><p>AI risk governance, human-in-the-loop compliance, adoption.</p></article>
+      <article class="card"><i class="fa-solid fa-certificate text-gold-700 text-xl mb-3"></i><h3>Advanced Clio Legal AI</h3><p>Intake automation, legal ops workflows, information governance.</p></article>
     </div>
 
     <h2 class="h2 mt-14 mb-8">Data-driven marketing &amp; digital strategy</h2>
     <div class="grid md:grid-cols-3 gap-6">
       <article class="card"><h3>Joe &amp; Emmy Liu Charitable Foundation</h3><ul class="list"><li>1,609% growth in weekly clicks</li><li>134% audience reach</li><li>75% click-through rate boost</li></ul></article>
-      <article class="card"><h3>Ruth Cheatham Foundation</h3><p>Programmatic advertising through The Trade Desk.</p></article>
+      <article class="card"><h3>Ruth Cheatham Foundation</h3><p>Programmatic ads on The Trade Desk.</p></article>
       <article class="card"><h3>ESBI Startup Weekend &amp; Plot-A-Thon</h3><ul class="list"><li>59% participation boost</li><li>$60K Trade Desk sponsorship</li></ul></article>
     </div>
 
     <h2 class="h2 mt-14 mb-8">Policy &amp; research</h2>
     <div class="grid md:grid-cols-2 gap-6">
-      <article class="card"><h3>Balancing AI Ethical Implications in Public Policy</h3><p>Examines algorithmic bias and the case for Human-in-the-Loop governance.</p></article>
-      <article class="card"><h3>UCLA CSRC / Oxnard Thriving Youth Survey</h3><p>Collected and analyzed Oxnard data on 3,000+ residents with UCLA CSRC. CITI Human Subjects Research Certified (ID: 54859564).</p></article>
+      <article class="card"><h3>Balancing AI Ethical Implications in Public Policy</h3><p>Algorithmic bias and Human-in-the-Loop governance.</p></article>
+      <article class="card"><h3>UCLA CSRC / Oxnard Thriving Youth Survey</h3><p>Analyzed data on 3,000+ Oxnard residents. CITI Human Subjects certified (ID: 54859564).</p></article>
     </div>
   </div>
 </section>
@@ -200,8 +216,7 @@ tailwind.config = { theme: { extend: {
   <div class="wrap py-14">
     <p class="kicker">About Me</p><h1 class="h2 mb-5">From marketing to legal operations and governance</h1>
     <div class="max-w-3xl space-y-4">
-      <p>My path began in business administration and marketing at CSU Channel Islands, where I learned to read data, understand audiences and lead organizations. Since August 2023, I have applied those skills to legal intake, where accuracy, speed and client trust matter every day.</p>
-      <p>At Pepperdine Graziadio, I deepened my focus on leadership and organizational management. Today I connect legal operations, risk governance and ESG strategy: building systems that are efficient, accountable and designed around people.</p>
+      <p>I pair a marketing degree and a leadership-focused MBA with hands-on legal intake experience to build efficient, accountable systems across legal operations, risk governance and ESG.</p>
     </div>
     <div class="grid md:grid-cols-2 gap-6 mt-10">
       <article class="card"><span class="badge">August 2026</span><h3>Pepperdine Graziadio MBA</h3><ul class="list"><li>Concentration in Leadership &amp; Organizational Management</li><li>SEER Business Certificate</li><li>2025 Reva Graziadio Endowed Scholarship Recipient</li></ul></article>
@@ -288,7 +303,7 @@ const lbTitle = document.getElementById('lbTitle');
 const lbNav = document.getElementById('lbNav');
 let current = 0;
 function show(title, src) { lbTitle.textContent = title; lbImg.src = src; lbImg.alt = title; if (!box.open) box.showModal(); }
-function showAward(i) { current = (i + awards.length) % awards.length; lbNav.classList.remove('hidden'); show(awards[current][0], base + awards[current][1]); }
+function showAward(i) { current = (i + awards.length) % awards.length; lbNav.classList.remove('hidden'); show(awards[current][0], document.querySelector(`[data-i="${current}"] img`).src); }
 document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => showAward(+b.dataset.i));
 document.querySelectorAll('.zoom').forEach(b => b.onclick = () => { lbNav.classList.add('hidden'); show(b.dataset.title, b.querySelector('img').src); });
 document.getElementById('lbClose').onclick = () => box.close();
